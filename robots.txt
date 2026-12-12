@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://12vstory.github.io/12Vstory/sitemap.xml
